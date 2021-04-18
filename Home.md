@@ -1,3 +1,3 @@
 How to setup Appearance for other applications:
 
-- [NeoVim](../NeoVim)
+- [NeoVim](wiki/NeoVim)
